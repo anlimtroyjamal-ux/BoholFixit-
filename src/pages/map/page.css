@@ -1,0 +1,15 @@
+#map-container .leaflet-pane {
+  z-index: 1 !important;
+}
+
+#map-container .leaflet-popup {
+  z-index: 10 !important;
+}
+
+#map-container .leaflet-control {
+  z-index: 10 !important;
+}
+
+#map-container .leaflet-control-zoom {
+  z-index: 10 !important;
+}
